@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "weather": {
+      "command": "C:\\Users\\LENOVO\\.local\\bin\\uv.EXE",
+      "args": [ "run", "--with", "mcp[cli]", "mcp", "run", "E:\\Langchain\\mcp_server\\mcp-server-basic\\server\\weather.py" ]
+    },
+    "my-mcp": {
+    "command": "npx",
+    "args": [ "-y", "mcp-remote", "https://api.supermemory.ai/mcp" ]
+    }
+  }
+}
